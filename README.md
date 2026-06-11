@@ -158,7 +158,7 @@ A ±2 kb window provides a practical balance between local motif disruption and 
 
 ## Suggested citation text
 
-If this workflow is used in a manuscript, cite NTv3 and describe this repository as the implementation used for citrus variant prioritization.
+If this workflow is used in a manuscript, cite NTv3 https://github.com/instadeepai/nucleotide-transformer and describe this repository as the implementation used for citrus variant prioritization.
 
 ## Notes
 
