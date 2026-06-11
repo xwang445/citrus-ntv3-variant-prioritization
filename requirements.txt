@@ -1,0 +1,10 @@
+numpy
+pandas
+pyfaidx
+tqdm
+jax[cpu]
+huggingface_hub
+transformers
+flax
+matplotlib
+seaborn

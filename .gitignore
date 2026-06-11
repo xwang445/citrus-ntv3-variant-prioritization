@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+env/
+
+# Large genomic files
+*.fa
+*.fasta
+*.fna
+*.fa.gz
+*.fasta.gz
+*.fai
+*.zip
+
+# Large results / model outputs
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.safetensors
+
+# Local configs
+config/paths.sh
+.env
+
+# macOS
+.DS_Store
+
+# Results, except placeholder
+results/*
+!results/.gitkeep
